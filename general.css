@@ -507,26 +507,26 @@ footer .button {
   }
 }
 
-@media (min-width: 1025px) and (max-width: 1200px) {
+@media (min-width: 1025px) and (max-width: 1439px) {
   .nav-links {
-    gap: 14px;
+    gap: 22px;
   }
 
   .nav-links li a {
-    font-size: 1.05rem;
+    font-size: 1.1rem;
   }
 
   .header-actions {
-    gap: 14px;
+    gap: 20px;
   }
 
   .header-button {
-    padding: 18px 22px;
+    padding: 18px 24px;
     font-size: 0.9rem;
   }
 
   .logo img {
-    height: 130px;
+    height: 140px;
   }
 }
 
