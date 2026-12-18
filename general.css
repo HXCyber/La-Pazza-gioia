@@ -208,7 +208,7 @@ body {
 }
 
 /* Activation du menu mobile quand coché */
-@media (max-width: 1024px) {
+@media (max-width: 1024.98px) {
   html:has(.hidden-checkbox:checked),
   body:has(.hidden-checkbox:checked) {
     overflow: hidden;
@@ -507,7 +507,7 @@ footer .button {
   }
 }
 
-@media (min-width: 1025px) and (max-width: 1439px) {
+@media (min-width: 1025px) {
   .nav-links {
     gap: 22px;
   }
