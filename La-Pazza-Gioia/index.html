@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Pazza Gioia</title>
+  <link rel="stylesheet" href="general.css">
+  <link rel="stylesheet" href="CSS/menu.css">
+  <link rel="icon" type="image/png" href="Images/principal_img/webicon-gioia.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="hero-header hero-home">
+    <div class="header-container">
+      <a class="logo" href="index.html">
+        <img src="Images/LaPazzaGioia-Logo.webp"
+            alt="La Pazza Gioia Logo">
+      </a>
+
+      <input type="checkbox"
+            id="toggle-input"
+            class="hidden-checkbox">
+
+      <label for="toggle-input"
+            class="menu-toggle"
+            aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+      </label>
+      
+    <nav class="nav-menu" aria-label="Main navigation">
+
+      <ul class="nav-links">
+        <li><a href="HTML/menu.html">Menu</a></li>
+        <li><a href="HTML/gallery.html">Gallery</a></li>
+        <li><a href="HTML/takeaway.html">Takeaway</a></li>
+        <li><a href="HTML/catering.html">Catering</a></li>
+        <li><a href="HTML/groupevents.html">Groups & Private Events</a></li>
+        <li><a href="HTML/about.html">About</a></li>
+        <li><a href="HTML/contact.html">Contact</a></li>
+      </ul>
+
+      <div class="header-actions">
+        <a href="https://www.instagram.com/lapazzagioia_bruxelles/"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Instagram">
+          <img src="Images/instagram-svgrepo-com.svg"
+               class="social-icon"
+               alt="">
+        </a>
+
+        <form action="https://book.restomanager.net/reservations/690f0686c565a6cf3202df34?language=en"
+              target="_blank">
+          <button class="button header-button" type="submit">
+            BOOK A TABLE
+          </button>
+        </form>
+      </div>
+
+    </nav>
+  </div>
+</header>
+
+  <main>
+    <section class="intro-block">
+      <h2>La Pazza Gioia</h2>
+      <p>Ristorante — Pizzeria</p>
+      <p>
+       <i>La Pazza</i> Gioia translates literally as ‘mad joy’ — but to Italians, 
+        it means something richer: embracing life to the fullest, indulging in its 
+        most beautiful pleasures without a second thought.
+      </p>
+      <p>
+        As our chef believes, great food isn't just nourishment,
+        it's one of life's most profound joys. 
+        Rich flavors, exceptional ingredients, and wine that warms the soul, 
+        that is what awaits you here.
+      </p>
+      <p>Step inside and taste la dolce vita.</p>
+       <form action="https://book.restomanager.net/reservations/690f0686c565a6cf3202df34?language=en" target="_blank">
+          <button class="button" type="submit">BOOK A TABLE</button>
+        </form>
+    </section>
+    <div class="sub-intro-image">
+      <img  src="Images/principal_img/LaPazzaGioia_14.jpg" alt="La Pazza Gioia Dish">
+    </div>
+
+<section>
+  <div class="menu-container">
+    <section class="content_menu">
+      <h1>Menu</h1>
+
+      <!-- Section 1 : Starters -->
+      <details class="accordion-item">
+        <summary class="accordion-toggle">
+          <span class="category-title">Starters</span>
+          <span class="icon-toggle">
+            <span></span>
+            <span></span>
+          </span>
+        </summary>
+
+        <div class="accordion-content">
+          <ul class="dish-list">
+            <li class="menu-dish">
+              <h3>
+                Antipasto Misto Italiano
+                <span class="price">— €19 / €32 to share</span>
+              </h3>
+              <ul class="option-menu-dish">
+                <li>A selection of Italian cured meats and cheeses, grilled vegetables and Taggiasca olives.</li>
+                <li>Salumi e formaggi italiani selezionati, verdure grigliate e olive taggiasche.</li>
+                <li>Sélection de charcuteries et fromages italiens, légumes grillés et olives taggiasche.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>
+                (Vegan) Finocchi arrosto
+                <span class="price">— 19</span>
+              </h3>
+              <ul class="option-menu-dish">
+                <li>Roasted fennel, lemon-infused chickpea purée and taggiasca olive crumble.</li>
+                <li>Finocchi arrosto, crema di ceci al limone e crumble di olive taggiasche.</li>
+                <li>Fenouils rôtis, crème de pois chiches au citron et crumble d’olives taggiasche.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>
+                Sgombro scottato, crema di carote, zenzero e arancia
+                <span class="price">— 21</span>
+              </h3>
+              <ul class="option-menu-dish">
+                <li>Seared fresh mackerel, roasted carrot velouté, fresh ginger and orange.</li>
+                <li>Sgombro fresco scottato, vellutata di carote arrosto, zenzero fresco e arancia.</li>
+                <li>Maquereau frais snacké, velouté de carottes rôties, gingembre frais et orange.</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- Section 2 : First course -->
+      <details class="accordion-item">
+        <summary class="accordion-toggle">
+          <span class="category-title">First course</span>
+          <span class="icon-toggle">
+            <span></span>
+            <span></span>
+          </span>
+        </summary>
+
+        <div class="accordion-content">
+          <ul class="dish-list">
+            <li class="menu-dish">
+              <h3>
+                (Vegetarian) Rigatoni alla crema di tartufo e Parmigiano Reggiano
+                <span class="price">— 23</span>
+              </h3>
+              <ul class="option-menu-dish">
+                <li>Rigatoni tossed in a Parmigiano Reggiano fondue, truffle cream and truffle oil.</li>
+                <li>Rigatoni mantecati in fonduta di Parmigiano Reggiano, crema di tartufo e olio al tartufo.</li>
+                <li>Rigatoni enrobés d’une fondue de Parmigiano Reggiano, crème de truffe et huile de truffe.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>
+                Spaghetti crema di peperoni rossi arrosto, gamberi e limone
+                <span class="price">— 22</span>
+              </h3>
+              <ul class="option-menu-dish">
+                <li>Spaghetti with a cream sauce made from roasted red peppers, prawn bisque and a hint of lemon.</li>
+                <li>Spaghetti alla crema di peperoni rossi arrosto, bisque di gamberi e profumo di limone.</li>
+                <li>Spaghetti à la crème de poivrons rouges rôtis, bisque de crevettes et touche de citron.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>
+                Tagliatelle al ragù bianco di coniglio
+                <span class="price">— 22</span>
+              </h3>
+              <ul class="option-menu-dish">
+                <li>Fresh tagliatelle with white rabbit ragù, rosemary and a light stock.</li>
+                <li>Tagliatelle all’uovo con ragù bianco di coniglio, rosmarino e fondo leggero.</li>
+                <li>Tagliatelles aux œufs au ragù blanc de lapin, romarin et jus léger.</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- Section 3 : The Untouchables -->
+      <details class="accordion-item">
+        <summary class="accordion-toggle">
+          <span class="category-title">The Untouchables</span>
+          <span class="icon-toggle">
+            <span></span>
+            <span></span>
+          </span>
+        </summary>
+
+        <div class="accordion-content">
+          <ul class="dish-list">
+            <li class="menu-dish">
+              <h3>
+                Lasagna Bolognese
+                <span class="price">— 19</span>
+              </h3>
+              <ul class="option-menu-dish">
+                <li>Fresh pasta sheets, Bolognese sauce, béchamel sauce, 24-month-aged Parmigiano Reggiano and fior di latte.</li>
+                <li>Sfoglie di pasta all’uovo, ragù alla bolognese, besciamella, Parmigiano Reggiano 24 mesi e fior di latte.</li>
+                <li>Feuilles de pâte aux œufs, ragù à la bolognaise, béchamel, Parmigiano Reggiano 24 mois et mozzarella fior di latte.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>
+                La Carbonara
+                <span class="price">— 19,50</span>
+              </h3>
+              <ul class="option-menu-dish">
+                <li>Fresh spaghetti or rigatoni with guanciale, egg yolk, pecorino and Parmigiano Reggiano.</li>
+                <li>Spaghetti o rigatoni all’uovo con guanciale, rosso d’uovo, pecorino e Parmigiano Reggiano.</li>
+                <li>Spaghetti ou rigatoni aux œufs, joue de porc, jaune d’œuf, pecorino et Parmigiano Reggiano.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>
+                (Vegetarian) Spaghetti al pesto di pistacchio e mozzarella di bufala
+                <span class="price">— 20,50</span>
+              </h3>
+              <ul class="option-menu-dish">
+                <li>Fresh spaghetti with homemade pistachio pesto, buffalo mozzarella and chopped pistachios.</li>
+                <li>Spaghetti all’uovo con pesto di pistacchio fatto in casa, mozzarella di bufala e granella di pistacchi.</li>
+                <li>Spaghetti aux œufs, pesto de pistaches maison, mozzarella de bufflonne et éclats de pistaches.</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- Section 4 : Main course -->
+      <details class="accordion-item">
+        <summary class="accordion-toggle">
+          <span class="category-title">Main course</span>
+          <span class="icon-toggle">
+            <span></span>
+            <span></span>
+          </span>
+        </summary>
+
+        <div class="accordion-content">
+          <ul class="dish-list">
+            <li class="menu-dish">
+              <h3>
+                Guancia di manzo brasata, fondo al vino rosso, purè di patate
+                <span class="price">— 27</span>
+              </h3>
+              <ul class="option-menu-dish">
+                <li>Slow-braised beef cheek, a reduced red wine sauce, and mashed potatoes.</li>
+                <li>Guancia di manzo brasata lentamente, fondo ristretto al vino rosso e purè di patate.</li>
+                <li>Joue de bœuf braisée lentement, jus réduit au vin rouge et purée de pommes de terre.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>
+                Filetto di merluzzo arrosto, salsa di peperoni rossi, olive, olio al prezzemolo
+                <span class="price">— 27</span>
+              </h3>
+              <ul class="option-menu-dish">
+                <li>Roasted cod fillet with a sauce of red peppers, olives and parsley oil.</li>
+                <li>Filetto di merluzzo arrosto, salsa di peperoni rossi, olive e olio al prezzemolo.</li>
+                <li>Filet de cabillaud rôti, sauce aux poivrons rouges, olives et huile au persil.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>
+                (Vegetarian) Melanzana alla parmigiana gratinata
+                <span class="price">— 20</span>
+              </h3>
+              <ul class="option-menu-dish">
+                <li>Oven-baked aubergines au gratin with tomato, Parmigiano Reggiano and fior di latte.</li>
+                <li>Melanzane gratinate al forno con pomodoro, Parmigiano Reggiano e fior di latte.</li>
+                <li>Aubergines gratinées au four, tomate, Parmigiano Reggiano et mozzarella fior di latte.</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- Section 5 : Pizza -->
+      <details class="accordion-item">
+        <summary class="accordion-toggle">
+          <span class="category-title">Pizza</span>
+          <span class="icon-toggle">
+            <span></span>
+            <span></span>
+          </span>
+        </summary>
+
+        <div class="accordion-content">
+          <div class="menu-intro">
+            <p>For the dough of our pizzas, including our vegan ones, we use Caputo ‘Sacco Rosso’ type ‘00’ soft wheat flour, which may contain traces of soya.</p>
+            <p>Per l’impasto delle nostre pizze, anche per quelle vegane, usiamo la farina di grano tenero tipo “00” Caputo ‘Sacco Rosso’ la quale potrebbe contenere tracce di soia.</p>
+            <p>Pour la pâte de nos pizzas, y compris les pizzas végétaliennes, nous utilisons de la farine de blé Caputo ‘Sacco Rosso’ de type ‘00’, qui peut contenir des traces de soja.</p>
+          </div>
+
+          <ul class="dish-list intro-aligned">
+            <li class="menu-dish">
+              <h3>Margherita <span class="price">— €15</span></h3>
+              <ul class="option-menu-dish">
+                <li>Tomato, fior di latte, Parmesan and basil.</li>
+                <li>Pomodoro, fior di latte, Parmigiano, basilico.</li>
+                <li>Tomate, fior di latte, Parmesan et basilic.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Benedicto <span class="price">— €20</span></h3>
+              <ul class="option-menu-dish">
+                <li>Tomato, fior di latte, Parma ham aged 24 months, rocket, Parmesan shavings and extra virgin olive oil.</li>
+                <li>Pomodoro, fior di latte, prosciutto crudo di Parma 24 mesi, rucola, scaglie di Parmigiano, olio extravergine.</li>
+                <li>Tomate, fior di latte, jambon cru de Parme 24 mois, roquette, copeaux de Parmesan et huile d'olive extra vierge.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Napoli <span class="price">— €16.50</span></h3>
+              <ul class="option-menu-dish">
+                <li>Tomato, fior di latte, anchovies, capers and basil.</li>
+                <li>Pomodoro, fior di latte, acciughe, capperi e basilico.</li>
+                <li>Tomate, fior di latte, anchois, câpres et basilic.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Salame <span class="price">— €17</span></h3>
+              <ul class="option-menu-dish">
+                <li>Tomato, fior di latte, Neapolitan salami and basil.</li>
+                <li>Pomodoro, fior di latte, salame napoletano e basilico.</li>
+                <li>Tomate, fior di latte, salami napolitain et basilic.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Quattro formaggi (white) <span class="price">— €18</span></h3>
+              <ul class="option-menu-dish">
+                <li>Fior di latte, gorgonzola, taleggio and smoked provola.</li>
+                <li>Fior di latte, gorgonzola, taleggio e provola affumicata.</li>
+                <li>Fior di latte, gorgonzola, taleggio et provola fumée.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Tartufo <span class="price">— €19</span></h3>
+              <ul class="option-menu-dish">
+                <li>Truffle sauce, fior di latte, rocket, truffled mushrooms, Parmesan shavings and truffle oil.</li>
+                <li>Salsa al tartufo, fior di latte, rucola, funghi tartufati, scaglie di Parmigiano e olio al tartufo.</li>
+                <li>Sauce à la truffe, fior di latte, roquette, champignons truffés, copeaux de Parmesan et huile de truffe.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Diavola <span class="price">— €18</span></h3>
+              <ul class="option-menu-dish">
+                <li>Tomato, fior di latte, spicy salami and basil.</li>
+                <li>Pomodoro, fior di latte, salame piccante e basilico.</li>
+                <li>Tomate, fior di latte, salami piquant et basilic.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Capricciosa <span class="price">— €19.50</span></h3>
+              <ul class="option-menu-dish">
+                <li>Tomato, fior di latte, cooked ham, mushrooms, artichokes and Taggiasca olives.</li>
+                <li>Pomodoro, fior di latte, prosciutto cotto, funghi, carciofi e olive taggiasche.</li>
+                <li>Tomate, fior di latte, jambon cuit, champignons, artichauts et olives Taggiasca.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Calabrese <span class="price">— €18</span></h3>
+              <ul class="option-menu-dish">
+                <li>Tomato, fior di latte, 'nduja, smoked provola and Parmesan.</li>
+                <li>Pomodoro, fior di latte, 'nduja, provola affumicata e Parmigiano.</li>
+                <li>Tomate, fior di latte, 'nduja, provola fumée et Parmesan.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Ortolana <span class="price">— €18.50</span></h3>
+              <ul class="option-menu-dish">
+                <li>Tomato, fior di latte, aubergine, courgette, grilled pumpkin, cherry tomatoes and basil.</li>
+                <li>Pomodoro, fior di latte, melanzane, zucchine, zucca grigliata, pomodorini e basilico.</li>
+                <li>Tomate, fior di latte, aubergines, courgettes, potiron grillé, tomates cerises et basilic.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Salsiccia e friarielli (white) <span class="price">— €19</span></h3>
+              <ul class="option-menu-dish">
+                <li>Fior di latte, Neapolitan sausage, friarielli and smoked provola.</li>
+                <li>Fior di latte, salsiccia napoletana, friarielli e provola affumicata.</li>
+                <li>Fior di latte, saucisse napolitaine, friarielli et provola fumée.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Autunno <span class="price">— €19</span></h3>
+              <ul class="option-menu-dish">
+                <li>Pumpkin cream, fior di latte, gorgonzola, crispy guanciale and red onion.</li>
+                <li>Crema di zucca, fior di latte, gorgonzola, guanciale croccante e cipolla rossa.</li>
+                <li>Crème de potiron, fior di latte, gorgonzola, guanciale croustillant et oignon rouge.</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- Section 6 : Vegan Pizza -->
+      <details class="accordion-item">
+        <summary class="accordion-toggle">
+          <span class="category-title">Vegan Pizza</span>
+          <span class="icon-toggle">
+            <span></span>
+            <span></span>
+          </span>
+        </summary>
+
+        <div class="accordion-content">
+          <p>Vegan fior di latte available +€1; all our pizzas can be made vegan.</p>
+
+          <ul class="dish-list intro-aligned">
+            <li class="menu-dish">
+              <h3>Marinara <span class="price">— €12.50</span></h3>
+              <ul class="option-menu-dish">
+                <li>Tomato, garlic, oregano and basil.</li>
+                <li>Pomodoro, aglio, origano e basilico.</li>
+                <li>Tomate, ail, origan et basilic.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Fiore d'autunno <span class="price">— €19</span></h3>
+              <ul class="option-menu-dish">
+                <li>Pumpkin cream, confit cherry tomatoes, rocket, seeds and toasted almonds.</li>
+                <li>Crema di zucca, pomodorini confit, rucola, semi e mandorle tostate.</li>
+                <li>Crème de potiron, tomates cerises confites, roquette, graines et amandes grillées.</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- Section 7 : Panuozzi -->
+      <details class="accordion-item">
+        <summary class="accordion-toggle">
+          <span class="category-title">Panuozzi (pizza sandwiches)</span>
+          <span class="icon-toggle">
+            <span></span>
+            <span></span>
+          </span>
+        </summary>
+
+        <div class="accordion-content">
+          <div class="menu-intro">
+            <p>A form of street-food sandwich from Campania, made with pizza dough and served hot.</p>
+            <p>Un incontournable de la cuisine napolitaine.</p>
+          </div>
+
+          <ul class="dish-list intro-aligned">
+            <li class="menu-dish">
+              <h3>Crudo <span class="price">— 18,50</span></h3>
+              <ul class="option-menu-dish">
+                <li>Fior di latte, prosciutto, rocket, shavings of Parmigiano, pine nuts.</li>
+                <li>Fior di latte, prosciutto crudo, rucola, scaglie di Parmigiano, pinoli.</li>
+                <li>Mozzarella fior di latte, jambon de Parme, roquette, flocons de parmesan, pignons de pin.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Porchetta <span class="price">— 17</span></h3>
+              <ul class="option-menu-dish">
+                <li>Fior di latte, roast potatoes, Ariccia IGP porchetta.</li>
+                <li>Fior di latte, patate arrosto, porchetta di Ariccia IGP.</li>
+                <li>Mozzarella fior di latte, pommes de terre rôties, tranche de porc rôti d’Ariccia IGP.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Boscaiolo <span class="price">— 17</span></h3>
+              <ul class="option-menu-dish">
+                <li>Sautéed button mushrooms, sausage, mild Gorgonzola.</li>
+                <li>Funghetti champignon trifolati, salsiccia, gorgonzola dolce.</li>
+                <li>Champignons sautés, saucisse fraîche, gorgonzola doux.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Mortazza e Pesto di pistacchi <span class="price">— 18</span></h3>
+              <ul class="option-menu-dish">
+                <li>Pistachio pesto, fior di latte, pistachio mortadella, buffalo mozzarella, basil, chopped pistachios, extra virgin olive oil.</li>
+                <li>Pesto di pistacchi, fior di latte, mortadella al pistacchio, mozzarella di bufala, basilico, granella di pistacchi, olio evo.</li>
+                <li>Pesto aux pistaches, mozzarella fior di latte, mortadelle à la pistache, mozzarella di bufala, basilic, pistaches concassées, huile d’olive extra vierge.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Salsiccia e Friarielli <span class="price">— 19,50</span></h3>
+              <ul class="option-menu-dish">
+                <li>Fior di latte, Neapolitan sausage, broccoli rabe, smoked provola.</li>
+                <li>Fior di latte, salsiccia napoletana, friarielli, provola affumicata.</li>
+                <li>Mozzarella fior di latte, saucisse napolitaine, Friarielli (brocoli-rave napolitain), provola fumée.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>(Vegan) Vegano <span class="price">— 18,50</span></h3>
+              <ul class="option-menu-dish">
+                <li>Chickpea and lemon cream, roasted fennel, roasted artichokes and a Taggiasca olive crumble.</li>
+                <li>Crema di ceci e limone, finocchi arrosto, carciofi arrosto e crumble di olive taggiasche.</li>
+                <li>Crème de pois chiches et citron, fenouil rôti, artichauts rôtis et crumble d’olives taggiasche.</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- Section 8 : Side dishes -->
+      <details class="accordion-item">
+        <summary class="accordion-toggle">
+          <span class="category-title">Side dishes</span>
+          <span class="icon-toggle">
+            <span></span>
+            <span></span>
+          </span>
+        </summary>
+
+        <div class="accordion-content">
+          <ul class="dish-list">
+            <li class="menu-dish">
+              <h3>Insalata mista <span class="price">— €6 side / €12 large</span></h3>
+              <ul class="option-menu-dish">
+                <li>Mixed salad with oven-baked pumpkin, artichokes and croutons.</li>
+                <li>Insalata mista con zucca al forno, carciofi e crostini.</li>
+                <li>Salade mixte au potiron rôti, artichauts et croûtons.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Verdure grigliate <span class="price">— €7</span></h3>
+              <ul class="option-menu-dish">
+                <li>Aubergine, courgette and grilled pumpkin with cherry tomatoes, extra virgin olive oil, salt and aromatic herbs.</li>
+                <li>Melanzane, zucchine e zucca grigliate con pomodorini, olio extravergine, sale ed erbe aromatiche.</li>
+                <li>Aubergines, courgettes et potiron grillés, tomates cerises, huile d'olive extra vierge, sel et herbes aromatiques.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Patate arrosto <span class="price">— €7</span></h3>
+              <ul class="option-menu-dish">
+                <li>Roast potatoes with aromatic herbs.</li>
+                <li>Patate arrosto con erbe aromatiche.</li>
+                <li>Pommes de terre rôties aux herbes aromatiques.</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- Section 9 : Desserts -->
+      <details class="accordion-item">
+        <summary class="accordion-toggle">
+          <span class="category-title">Desserts</span>
+          <span class="icon-toggle">
+            <span></span>
+            <span></span>
+          </span>
+        </summary>
+
+        <div class="accordion-content">
+          <ul class="dish-list">
+            <li class="menu-dish">
+              <h3>Tiramisù <span class="price">— €7.50 single / €10 double to share</span></h3>
+              <ul class="option-menu-dish">
+                <li>Traditional tiramisu.</li>
+                <li>Tiramisù tradizionale.</li>
+                <li>Tiramisu traditionnel.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Panna cotta <span class="price">— €10</span></h3>
+              <ul class="option-menu-dish">
+                <li>Delicate panna cotta served with fruit coulis.</li>
+                <li>Delicata panna cotta servita con coulis di frutta.</li>
+                <li>Panna cotta délicate servie avec un coulis de fruits.</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Torta di mele <span class="price">— €10</span></h3>
+              <ul class="option-menu-dish">
+                <li>Soft apple cake served with yogurt sauce.</li>
+                <li>Morbida torta di mele servita con salsa allo yogurt.</li>
+                <li>Gâteau moelleux aux pommes servi avec une sauce au yaourt.</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- Section 10 : Drinks -->
+      <details class="accordion-item">
+        <summary class="accordion-toggle">
+          <span class="category-title">Drinks</span>
+          <span class="icon-toggle">
+            <span></span>
+            <span></span>
+          </span>
+        </summary>
+
+        <div class="accordion-content">
+          <ul class="dish-list">
+            <li class="menu-dish">
+              <h3>Water</h3>
+              <ul class="option-menu-dish">
+                <li>Still Panna 100cl €7.50 · Sparkling San Pellegrino 100cl €7.50 · Still Panna 50cl €5.50 · Sparkling San Pellegrino 50cl €5.50</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Soft drinks</h3>
+              <ul class="option-menu-dish">
+                <li>Coca-Cola 20cl €3.50 · Coca-Cola Zero 20cl €3.50 · Sprite 20cl €3.50 · San Pellegrino Aranciata 20cl €5 · San Pellegrino Aranciata Rossa 20cl €5 · San Pellegrino Limonata 20cl €5 · San Pellegrino Tonica 20cl €5 · Chinotto 20cl €6 · Fever-Tree Ginger Ale 20cl €5.50 · Peach Iced Tea €4.50</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Juices</h3>
+              <ul class="option-menu-dish">
+                <li>Orange juice €5 · Apple juice €5 · Peach juice €4.50</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Italian beers</h3>
+              <ul class="option-menu-dish">
+                <li>Ichnusa Unfiltered (6.5%) — €6.50 · Ichnusa Classica €5.50 · Moretti €5.50</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Belgian beers</h3>
+              <ul class="option-menu-dish">
+                <li>Klaklak craft beer €7.50 · Duvel €6 · Leffe Blonde €5.50 · Vedett Extra White €5.50 · Leffe Zero (alcohol-free) €5.50</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Cocktails</h3>
+              <ul class="option-menu-dish">
+                <li>Aperol Spritz €12 · Americano €12 · Gin Tonic €12 · Negroni €12</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Amari</h3>
+              <ul class="option-menu-dish">
+                <li>Averna €7 · Amaro del Capo €7 · Cynar €7 · Montenegro €7 · Disaronno €7</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Liqueurs</h3>
+              <ul class="option-menu-dish">
+                <li>Limoncello €6.50 · Mirto €6.50 · Sambuca €6.50</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Spirits</h3>
+              <ul class="option-menu-dish">
+                <li>Grappa Amarone Barricata €7 · Grappa Toscana Nonino €7 · Vecchia Romagna €6.50</li>
+              </ul>
+            </li>
+
+            <li class="menu-dish">
+              <h3>Coffee &amp; infusions</h3>
+              <ul class="option-menu-dish">
+                <li>Espresso €3.50 · Decaf €4 · Macchiato €4 · Double espresso €5 · Lungo €4 · Cappuccino €5 · Hot tea €4 · Fresh mint infusion €5</li>
+              </ul>
+            </li>
+          </ul>
+
+          <p>
+            <i>
+              For specific allergies or intolerances, please ask our staff /
+              Per allergie o intolleranze specifiche, chiedete al nostro personale /
+              Pour toute allergie ou intolérance spécifique, demandez à notre équipe.
+            </i>
+          </p>
+        </div>
+      </details>
+    </section>
+  </div>
+
+
+    <!-- Section Hero Image -->
+  <section class="menu-hero-section">
+      <img src="Images/menu_img/LaPazzaGioia_22.jpg" class="menu-hero-image" alt="Menu Hero">
+      <div class="menu-hero-overlay"></div>
+  </section>
+  </main>
+
+  <footer>
+  <div class="first-section-footer">
+    <h3>la Pazza Gioia</h3>
+    <p>
+      Rue Archimède 43<br>
+      1000 Brussels, Belgium<br>
+      <br>
+      <a href="mailto:welcome@lapazzagioia.be" class="footer-link-underline">welcome@lapazzagioia.be</a><br>
+      Call: <a href="tel:026728903" class="footer-link-underline">02 672 89 03</a><br>
+      mobile: <a href="tel:471821567" class="footer-link-underline">471 82 15 67</a>
+    </p>
+     <form action="https://book.restomanager.net/reservations/690f0686c565a6cf3202df34?language=en" target="_blank">
+        <button class="button" type="submit">BOOK A TABLE</button>
+     </form>
+  </div>
+    
+    <div class="second-section-footer">
+      <h3>Hours</h3>
+
+      <p>
+        Restaurant<br>
+        Monday to Friday:<br>
+        12:00-15:00 and 18:00-22:00<br>
+        Saturday: 18:30-22:00<br>
+        Sunday: closed
+      </p>
+
+      <p>
+        Takeaway<br>
+        Wednesday to Sunday: 17:00-22:00<br>
+        Monday and Tuesday: closed
+      </p>
+    </div>
+    
+    <div class="third-section-footer">
+      <h3>Follow</h3>
+      <p><a href="https://www.instagram.com/lapazzagioia_bruxelles/" rel="noopener noreferrer" alt="instagram-pazza" >Instagram</a></p>
+      <p><a href="https://www.facebook.com/lapazzagioiabrussels" rel="noopener noreferrer" alt="facebook-pazza">Facebook</a></p>  
+    </div>
+  </footer>
+</body>
+</html>
