@@ -532,8 +532,25 @@ footer .button {
 
 
 @media (min-width: 1440px) {
+  .logo img {
+    height: 140px;
+  }
+
   .nav-links {
-    gap: 25px;
+    gap: 22px;
+  }
+
+  .nav-links li a {
+    font-size: 1.1rem;
+  }
+
+  .header-actions {
+    gap: 20px;
+  }
+
+  .header-button {
+    padding: 18px 24px;
+    font-size: 0.9rem;
   }
 
   .hero-home.hero-header {
